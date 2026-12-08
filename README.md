@@ -16,6 +16,8 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - [Data and tools](#data-and-tools)
 - [Communities](#communities)
 - [Quant](#quant)
+- [Short selling and accounting](#short-selling-and-accounting)
+- [Industry data and special situations](#industry-data-and-special-situations)
 - [How to use this list](#how-to-use-this-list)
 - [Contributing](#contributing)
 - [License](#license)
@@ -31,9 +33,11 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - A · [Pershing Square Challenge](https://business.columbia.edu/heilbrunn/about/pershing-square-challenge). Columbia MBA pitch competition judged by Bill Ackman and other investors.
 - A · [SumZero](https://sumzero.com/). Buy-side research platform with a large pitch archive and restricted access.
 - A · [Kevin Zeng's pitch archive](https://kevinzeng.co/pitches/). Personal pitch site with pitch decks and the underlying models.
+- A · [UNC Alpha Challenge pitch archive](https://lab.kudithipudi.org/value-investing/competitions/2). Equity and credit competition pitches with decks where available.
 - B · [Buyside Digest](https://www.buysidedigest.com/pitches). A searchable roundup of fund letters and investment pitches.
 - B · [Culverhouse Investment Management Group](https://www.uacimg.com/). University of Alabama student fund and stock pitch competition team.
 - B · [Scuttlebutt Research's tips for investment pitches](https://scuttlebuttresearch.substack.com/p/scuttlebutts-tips-for-investment). A guide to explaining why a stock is mispriced.
+- B · [Student Pitch Archive](https://lab.kudithipudi.org/value-investing/competitions). Browse competitions by school and use the linked decks and recordings to study the arguments.
 
 ## Training and courses
 
@@ -44,6 +48,7 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - A · [CFA Institute Research Foundation](https://rpc.cfainstitute.org/research-foundation). Free finance monographs and research.
 - A · [Yale Financial Markets](https://oyc.yale.edu/economics/econ-252-11). Robert Shiller's course lectures and materials.
 - A · [MIT OCW Finance Theory I](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/). Andrew Lo's course on valuation and portfolio theory.
+- A · [Mauboussin and Callahan on capital allocation](https://www.morganstanley.com/im/en-au/institutional-investor/insights/consilient-observer/capital-allocation.html). Use the paper to assess whether a company's reinvestment and payouts create value.
 - B · [Mergers & Inquisitions](https://mergersandinquisitions.com/). Free articles on modeling and recruiting.
 - B · [Wall Street Prep](https://www.wallstreetprep.com/knowledge/). Free guides on accounting and financial modeling.
 
@@ -52,9 +57,12 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - S · [Berkshire Hathaway shareholder letters](https://www.berkshirehathaway.com/letters/letters.html). Buffett's annual letters, with the public archive starting in 1977.
 - S · [Howard Marks memos](https://www.oaktreecapital.com/insights/memos). Oaktree's archive on market cycles and risk.
 - S · [Constellation Software shareholder letters](https://www.csisoftware.com/category/pres-letters). Mark Leonard on capital allocation and compounding.
+- S · [Nomad Investment Partnership letters](https://igyfoundation.org.uk/wp-content/uploads/2026/10/Nomad_Partnership_Letters_1-1-1.pdf). Nick Sleep and Qais Zakaria explain why some businesses share scale benefits with customers.
+- S · [CNBC Warren Buffett Archive](https://buffett.cnbc.com/). Search Berkshire meeting transcripts and watch Buffett and Munger answer shareholder questions.
 - A · [Amazon shareholder letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx). The archive starts with Bezos's 1997 letter.
 - A · [Fundsmith annual letters](https://www.fundsmith.co.uk/letters-to-shareholders/). Terry Smith explains portfolio decisions and quality investing.
 - A · [Pershing Square Holdings letters and reports](https://pershingsquareholdings.com/company-reports/). Ackman's letters and fund reports.
+- A · [Warren Buffett interview archive](https://github.com/dmarlin-umich/warren-buffett-archive). Daniel Marlin's index of Buffett interviews and related material.
 - B · [Third Point investor letters](https://www.thirdpointlimited.com/investor-relations/investor-letters/). Selected public updates and commentary from Dan Loeb's firm.
 - B · [Markel Group shareholder letters](https://www.markelgroup.com/investor-relations). Tom Gayner and other Markel leaders on insurance and capital allocation.
 
@@ -117,10 +125,13 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - S · [SEC EDGAR full-text search](https://www.sec.gov/edgar/search/). Search the full text of electronic filings since 2001.
 - S · [FRED](https://fred.stlouisfed.org/). Economic and financial time series from the St. Louis Fed.
 - S · [Damodaran Online datasets](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html). Industry multiples and margins. Also useful for beta and cost of capital.
+- S · [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces). Pull filing histories and standardized XBRL facts into a model. Check the original footnotes for company-specific definitions.
 - A · [Kenneth French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). Factor returns and research portfolios, with some U.S. series starting in 1926.
 - A · [Koyfin](https://www.koyfin.com/). Financial data and stock screening with a free tier.
 - A · [Quartr](https://quartr.com/). Earnings call audio and transcripts alongside investor presentations.
 - A · [Dataroma](https://www.dataroma.com/m/home.php). Track reported holdings of selected investors from 13F filings.
+- A · [FINRA equity short interest](https://www.finra.org/finra-data/browse-catalog/equity-short-interest). Reported outstanding short positions on scheduled settlement dates.
+- A · [FRED API](https://fred.stlouisfed.org/docs/api/fred/). Pull economic series into a model and use ALFRED for historical data vintages.
 - B · [TIKR](https://www.tikr.com/). Global company financials and estimates.
 - B · [Finviz](https://finviz.com/). Stock screening and market heat maps.
 - B · [OpenBB](https://github.com/OpenBB-finance/OpenBB). Open-source financial data platform.
@@ -130,6 +141,7 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - B · [OpenInsider](http://openinsider.com/). Screens for reported insider purchases and sales.
 - B · [WhaleWisdom](https://whalewisdom.com/). 13F tracking and historical holdings.
 - B · [Google Trends](https://trends.google.com/trends/). Free data on relative search interest.
+- B · [NBER business cycle dating](https://www.nber.org/research/business-cycle-dating). U.S. recession and expansion dates for checking cycle exposure.
 
 ## Communities
 
@@ -148,6 +160,28 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - B · [Alpha Architect](https://alphaarchitect.com/blog/). Summaries and discussion of factor investing research.
 - B · [Robert Carver's qoppac blog](https://qoppac.blogspot.com/). Systematic trading from a former AHL portfolio manager.
 - B · [Quantitative Finance Stack Exchange](https://quant.stackexchange.com/). Technical questions on asset pricing and other quantitative finance topics.
+
+## Short selling and accounting
+
+- S · [SEC Accounting and Auditing Enforcement Releases](https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases). Read the enforcement record to see how accounting issues surface in filings.
+- A · [Muddy Waters Research](https://muddywatersresearch.com/research/). Published short theses for studying how investigators support a claim.
+- A · [Hindenburg Research](https://hindenburgresearch.com/). Archived reports that show how short sellers use public records and interviews.
+- B · [SEC trading suspensions](https://www.sec.gov/enforcement-litigation/trading-suspensions). Orders and notices for studying disclosures that led the SEC to halt trading.
+
+For a short case study, read the report and the issuer's response. Check the underlying filings, then write down which operating metric or accounting disclosure would settle the disagreement.
+
+## Industry data and special situations
+
+- A · [Census economic indicators](https://www.census.gov/economic-indicators/). Retail sales, housing starts and manufacturing orders for testing demand assumptions.
+- A · [EIA open data](https://www.eia.gov/opendata/). Energy production, inventories and electricity data.
+- A · [BLS public data API](https://www.bls.gov/developers/). Wage, employment and price series for testing labor costs and pricing.
+- A · [USITC DataWeb](https://dataweb.usitc.gov/). U.S. trade data by product and trading partner.
+- A · [UK Competition and Markets Authority cases](https://www.gov.uk/cma-cases). Official merger case pages and decisions.
+- A · [DOJ antitrust case filings](https://www.justice.gov/atr/antitrust-case-filings). Complaints and judgments for diligence on deal risk.
+- B · [FDA Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/). Approval histories, labels and review documents for underwriting drug launches and competitor entry.
+- B · [ClinicalTrials.gov](https://clinicaltrials.gov/). Trial designs and primary endpoints for assessing upcoming readouts.
+- B · [FCC broadband data downloads](https://broadbandmap.fcc.gov/data-download). Fixed and mobile coverage data for studying broadband competition by geography.
+- B · [Federal Reserve bank stress tests](https://www.federalreserve.gov/supervisionreg/stress-tests-capital-planning.htm). Scenarios and results for comparing how large banks absorb losses.
 
 ## How to use this list
 
