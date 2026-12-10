@@ -12,6 +12,8 @@ Maintained by Daniel Marlin. Pull requests welcome.
 
 [Investor stories and correspondence](investor-stories.md) collects firsthand accounts, letters, and archival material from Buffett and other leading investors.
 
+[Lines worth keeping](lines/README.md) pulls one quote and the key numbers from classic books, letters, research and deals, with what each means and how to use it.
+
 ## Contents
 
 - [Pitch and idea archives](#pitch-and-idea-archives)
