@@ -10,6 +10,8 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - [Gregory Blotnick’s stock pitch archive](https://gregoryblotnick.com/pitches/). Sample long and short equity pitches, including write-ups prepared for interviews.
 - [Inside Equity Research with Richard Toad](https://newsletter.richardtoad.com/). Jerry Diao’s newsletter on hedge fund strategies, stock pitches, and equity research careers.
 
+[Investor stories and correspondence](investor-stories.md) collects firsthand accounts, letters, and archival material from Buffett and other leading investors.
+
 ## Contents
 
 - [Pitch and idea archives](#pitch-and-idea-archives)
