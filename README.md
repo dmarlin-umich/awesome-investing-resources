@@ -4,6 +4,12 @@ A curated list for fundamental investors. It starts with stock pitches and analy
 
 Maintained by Daniel Marlin. Pull requests welcome.
 
+## Top investing sources
+
+- [Peak Frameworks](https://www.peakframeworks.com/). Paid finance training with stock pitch examples, Excel models, and case studies for hedge fund and private equity recruiting.
+- [Gregory Blotnick’s stock pitch archive](https://gregoryblotnick.com/pitches/). Sample long and short equity pitches, including write-ups prepared for interviews.
+- [Inside Equity Research with Richard Toad](https://newsletter.richardtoad.com/). Jerry Diao’s newsletter on hedge fund strategies, stock pitches, and equity research careers.
+
 ## Contents
 
 - [Pitch and idea archives](#pitch-and-idea-archives)
@@ -69,14 +75,12 @@ Maintained by Daniel Marlin. Pull requests welcome.
 ## Writers and newsletters
 
 - S · [Money Stuff](https://www.bloomberg.com/account/newsletters/money-stuff). Matt Levine explains how finance works through the day's deals and disputes.
-- S · [The Equity Analyst](https://richardtoad.beehiiv.com/). Richard Toad's fund-by-fund primers and stock pitch advice.
 - A · [Yet Another Value Blog](https://www.yetanothervalueblog.com/). Andrew Walker interviews investors and writes about special situations.
 - A · [Net Interest](https://www.netinterest.co/). Marc Rubinstein on banking and fintech.
 - A · [The Diff](https://www.thediff.co/). Byrne Hobart on inflection points in finance and tech.
 - A · [Stratechery](https://stratechery.com/). Ben Thompson on tech strategy and business models.
 - A · [SemiAnalysis](https://semianalysis.com/). Semiconductor and AI infrastructure research.
 - A · [Brett Caughran's threads](https://x.com/Fundamenta1Edge). How to prepare for earnings and find the key driver.
-- B · [Gregory Blotnick](https://www.gregoryblotnick.com/). Long-form writing on investing and markets.
 - B · [MBI Deep Dives](https://www.mbi-deepdives.com/). Detailed public-company research.
 - B · [Speedwell Research](https://speedwellresearch.com/). Long-form reports on individual businesses.
 - B · [Fabricated Knowledge](https://www.fabricatedknowledge.com/). Semiconductor investing and industry analysis.
